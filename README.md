@@ -10,7 +10,7 @@ Public web front door for **Microsoft's Customer Innovation Team**: [https://cus
 
 ## Architecture
 
-Static HTML, CSS, and vanilla JavaScript served straight from `main` (`/`) via GitHub Pages (`.nojekyll`) with self-hosted Geist typography and zero runtime dependencies.
+Static production bundle built with React, Tailwind CSS, and Ouro HX components, served straight from `main` (`/`) via GitHub Pages (`.nojekyll`) with self-hosted Geist typography.
 
 ## License
 
