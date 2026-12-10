@@ -1,0 +1,13 @@
+# Customer Innovation Team (Microsoft)
+
+> People and agents, riding tandem. Hands-on architectures, live-proven code, and agent-ready playbooks built alongside engineering teams and published in the open.
+
+- Web Front Door: https://customer-innovation.github.io/
+- GitHub Organization: https://github.com/customer-innovation
+
+## Featured Destinations
+
+- [Microsoft Work IQ + Shared-Memory MCP Showcase](https://customer-innovation.github.io/workiq-agent-poc/): Two-way reference implementation connecting shared-memory MCP backends and Microsoft 365 Copilot, with live Entra Agent User proofs, recorded demos, cost model, and adoption guide.
+- [workiq-agent-poc Repository](https://github.com/customer-innovation/workiq-agent-poc): Runnable TypeScript source, verification suite, and reproducible tenant bootstrap scripts (MIT).
+- [workiq-agent-poc AGENTS.md](https://github.com/customer-innovation/workiq-agent-poc/blob/main/AGENTS.md): Structured playbook for coding agents mapping Work IQ and Custom Federated Copilot Connectors into a codebase.
+- [Agent-Driven Test-Tenant Automation](https://github.com/customer-innovation/workiq-agent-poc/blob/main/docs/agent-admin-automation.md): Vendor-standard patterns for automating Microsoft 365 and Entra test-tenant setup with software TOTP, Azure Key Vault, least-privilege Provisioner apps, and synthetic ACL canaries without weakening MFA.
