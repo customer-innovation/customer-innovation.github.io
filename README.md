@@ -15,3 +15,5 @@ Static production bundle built with React, Tailwind CSS, and Ouro HX components,
 ## License
 
 [MIT](LICENSE)
+
+*Independent, unofficial open-source reference built against publicly documented Microsoft 365, Entra, and Work IQ APIs using synthetic data. Provided as-is under the MIT License, with no official Microsoft endorsement, support, or SLA.*
