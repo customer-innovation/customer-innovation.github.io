@@ -11,3 +11,5 @@
 - [workiq-agent-poc Repository](https://github.com/customer-innovation/workiq-agent-poc): Runnable TypeScript source, verification suite, and reproducible tenant bootstrap scripts (MIT).
 - [workiq-agent-poc AGENTS.md](https://github.com/customer-innovation/workiq-agent-poc/blob/main/AGENTS.md): Structured playbook for coding agents mapping Work IQ and Custom Federated Copilot Connectors into a codebase.
 - [Agent-Driven Test-Tenant Automation](https://github.com/customer-innovation/workiq-agent-poc/blob/main/docs/agent-admin-automation.md): Vendor-standard patterns for automating M365 and Entra test-tenant setup with software TOTP, Azure Key Vault, least-privilege Provisioner apps, and synthetic ACL canaries without weakening MFA.
+
+> Note: Independent, unofficial open-source reference built against publicly documented APIs using synthetic data. Provided as-is under the MIT License, with no official Microsoft endorsement, support, or SLA.
